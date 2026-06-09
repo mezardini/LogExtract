@@ -53,7 +53,7 @@ The tool relies on Go's internal flag evaluation engine to handle input runtime 
 
 | Flag | Default | Description |
 |------|---------|-------------|
-| `-filepath` | `"fileDir"` | The path to the folder containing target files to be searched. |
+| `-path` | `"fileDir"` | The path to the folder containing target files to be searched. |
 | `-text` | `"searchText"` | The target keyword or byte string sequence to look for. |
 
 ## Running the Program
